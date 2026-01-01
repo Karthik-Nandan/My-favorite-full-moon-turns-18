@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Zeyada&display=swap');
+
+
+
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-size: 1000px;
+  background-image: url("https://www.psdgraphics.com/wp-content/uploads/2022/01/white-math-paper-texture.jpg");
+  background-position: center center;
+}
+
+
+
+.paper {
+  background-image: url("https://aicdn.picsart.com/45ddd336-f6d4-4ef3-bcf7-2d2cb90028a7.png");
+  background-size: 500px;
+  background-position: center center;
+  padding: 20px 100px;
+/*  min-width: 800px; */
+  
+  transform: rotateZ(-5deg);
+  box-shadow: 1px 15px 20px 0px rgba(0,0,0,0.5);
+  
+  position: absolute;
+}
+
+
+.paper.heart {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+.paper.image {
+  padding: 10px;
+}
+.paper.image p {
+  font-size: 30px;
+}
+
+img {
+  max-height: 200px;
+  width: 100%;
+  user-select: none;
+}
+
+.paper.heart::after {
+  content: "";
+  background-image: url('https://aicdn.picsart.com/f935994a-c608-42d2-8f90-b45288ee478e.png');
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-size: 200px;
+  background-position: center center;
+  background-repeat: no-repeat;
+  opacity: 1;
+}
+body {
+  background: linear-gradient(180deg, #fcd2d2, #F3D9E1);
+}
+
+.sakura-petals {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.sakura-petals span {
+  position: absolute;
+  top: -10%;
+  width: 41px;
+  height: 41px;
+  background: #F77FBE;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(45deg);
+  animation: sakura-fall 22s linear infinite;
+  opacity: 0.75;
+}
+
+/* Variation */
+.sakura-petals span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.sakura-petals span:nth-child(2) { left: 25%; animation-delay: 6s; width: 12px; height: 12px; }
+.sakura-petals span:nth-child(3) { left: 40%; animation-delay: 12s; }
+.sakura-petals span:nth-child(4) { left: 55%; animation-delay: 4s; width: 18px; height: 18px; }
+.sakura-petals span:nth-child(5) { left: 70%; animation-delay: 10s; }
+.sakura-petals span:nth-child(6) { left: 85%; animation-delay: 2s; width: 14px; height: 14px; }
+.sakura-petals span:nth-child(7) { left: 95%; animation-delay: 14s; }
+
+/* Natural drifting */
+@keyframes sakura-fall {
+  0% {
+    transform: translateY(0) translateX(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(120vh) translateX(-40px) rotate(360deg);
+  }
+}
+
+
+p {
+  font-family: 'Zeyada';
+  font-size: 50px;
+  color: rgb(0,0,100);
+  opacity: 0.75;
+  user-select: none;
+  
+  // filter: drop-shadow(2px 1.5px 1px rgba(0,0,105,0.9));
+}
